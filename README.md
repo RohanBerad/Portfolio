@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rohan Berad — Portfolio Website
 
 A modern, animated portfolio built with pure HTML5, CSS3 & JavaScript.  
@@ -71,3 +72,7 @@ rohan_portfolio/
 ---
 
 Built with ❤️ for Rohan Berad — 2025
+=======
+# Portfolio
+this is my portfolio to for my intro and showing skills to peoples 
+>>>>>>> 6f816bf880cfcc283da3a22e95b75b2b45c08e8e
